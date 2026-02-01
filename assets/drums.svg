@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <g fill="#000000">
+    <ellipse cx="260" cy="130" rx="120" ry="45"/>
+    <rect x="245" y="165" width="30" height="140"/>
+    <rect x="210" y="190" width="15" height="90" transform="rotate(-30 217 235)"/>
+    <ellipse cx="650" cy="140" rx="120" ry="45"/>
+    <rect x="635" y="175" width="30" height="160"/>
+    <ellipse cx="720" cy="240" rx="100" ry="35"/>
+    <rect x="705" y="270" width="30" height="110"/>
+    <ellipse cx="450" cy="255" rx="160" ry="80"/>
+    <ellipse cx="380" cy="240" rx="95" ry="55"/>
+    <ellipse cx="520" cy="240" rx="95" ry="55"/>
+    <rect x="300" y="285" width="40" height="150"/>
+    <rect x="560" y="285" width="40" height="150"/>
+    <ellipse cx="450" cy="390" rx="180" ry="110"/>
+    <!-- stands -->
+    <path d="M245 305 L150 390 L170 400 L255 330 Z"/>
+    <path d="M650 330 L720 420 L740 410 L665 320 Z"/>
+    <path d="M635 330 L560 420 L580 430 L650 330 Z"/>
+    <path d="M705 380 L780 470 L800 460 L720 380 Z"/>
+    <path d="M705 380 L640 470 L660 480 L720 380 Z"/>
+  </g>
+</svg>
